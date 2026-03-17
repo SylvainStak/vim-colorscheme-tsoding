@@ -59,6 +59,7 @@ highlight Todo                  cterm=bold   ctermfg=221 ctermbg=NONE           
 highlight Error                 cterm=bold   ctermfg=203 ctermbg=NONE           gui=bold   guifg=#f43841 guibg=NONE
 
 
+highlight Cursor                cterm=NONE          ctermfg=black   ctermbg=yellow  gui=italic,bold   guifg=black   guibg=yellow
 highlight CursorLine            cterm=italic,bold   ctermfg=234     ctermbg=109     gui=italic,bold   guifg=#181818 guibg=#99a4c3
 highlight QuickFixLine          cterm=italic,bold   ctermfg=234     ctermbg=109     gui=italic,bold   guifg=#181818 guibg=#99a4c3
 highlight Directory             cterm=italic,bold   ctermfg=109     ctermbg=NONE    gui=italic,bold   guifg=#99a4c3 guibg=NONE
@@ -76,6 +77,7 @@ highlight IncSearch                                 ctermfg=11      ctermbg=234 
 
 highlight Pmenu      cterm=NONE  ctermfg=252 ctermbg=235 gui=NONE guifg=#d4d4d4 guibg=#202328
 highlight PmenuSel   cterm=bold  ctermbg=24  ctermfg=231 gui=bold guifg=#ffffff guibg=#3a587a
-highlight PmenuSbar  ctermbg=236 guibg=#2a2d32 
+highlight PmenuSbar  ctermbg=236 guibg=#2a2d32
 highlight PmenuThumb ctermbg=241 guibg=#5a5f66
+highlight SpecialKey ctermfg=8   guifg=#292929
 
